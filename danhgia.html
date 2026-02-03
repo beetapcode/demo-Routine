@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> 
+    <link rel="stylesheet" href="css/style.css"> 
+    <title>Đánh giá</title>
+
+</head>
+<body>
+<!-------------------------MENU  -->
+    <header>
+        <div class="container">
+            <div class="row-flex">
+                <div class="header-bar-icon">
+                    <i class='bx bx-menu'></i>
+                </div>
+                <div class="header-logo">
+                    <img src="./images/logo.png" alt="">
+                </div>
+                <div class="header-logo-mobile">
+                    <img src="./images/logo.png" alt="">
+                </div>
+                <div class="header-nav active">
+                    <nav>
+                        <ul>
+                            <li><a href="./index.html">TRANG CHỦ</a></li>
+                            <li><a href="./sanpham.html">SẢN PHẨM</a></li>
+                            <li><a href="./bosuutap.html">BỘ SƯU TẬP</a></li>
+                            <li><a href="./posts.html">BÀI VIẾT</a></li>
+                            <li><a href="./contact.html">LIÊN HỆ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="header-search">
+                    <input type="text" placeholder="Tìm kiếm ">
+                    <i class='bx bx-search'></i>
+                </div>
+                <div class="header-cart">
+                    <a href="./cart.html"><i class='bx bx-cart-alt' number="3" ></i></a>
+                </div>
+                <div class="header-user">
+                    <i id="userIcon" class='bx bxs-user '></i>
+                </div>
+            </div>
+        </div>
+    </header>
+<!-------------------------SLIDER  -->
+    
+    <section class="slider-sp">
+        <div class="slider-items">
+            <div class="slider-item">
+                <!-- <img src="./images/slidersp.jpeg" alt=""> -->
+            </div>
+        </div>
+    </section>
+<!-------------------------END SLIDER  -->
+<!------------------------PRODUCT(Chi Tiet)-->
+<section class="product-detail p-to-top">
+    <div class="container">
+        <div class="row-grid">
+            <p class="heading-text">ĐÁNH GIÁ SẢN PHẨM</p>
+        </div>
+        <div class="row-grid">
+            <div class="product-detail-left2">
+                <img class="main-image" src="./images-sp/product1.1.jpeg" alt="">
+            </div>
+            <div class="product-detail-right2">
+                <div class="product-detail-right-infor2">
+                    <h1>Áo Sơ Mi Dài Tay Essentials Cotton</h1>
+                    <div class="review-form">
+                        <form action="#">
+                            <div class="form-group">
+                                <label for="rating">Đánh Giá:</label>
+                                <select id="rating" name="rating" required>
+                                    <option id="star-danhgia" value="5">5⭐ - Tuyệt vời</option>
+                                    <option id="star-danhgia" value="4">4⭐ - Rất tốt</option>
+                                    <option id="star-danhgia" value="3">3⭐ - Bình thường</option>
+                                    <option id="star-danhgia" value="2">2⭐ - Không hài lòng</option>
+                                    <option id="star-danhgia" value="1">1⭐ - Rất tồi</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="review">Nhận xét của bạn:</label>
+                                <textarea id="review" name="review" rows="5" required></textarea>
+                            </div>
+                            <button class="main-btn">Gửi Đánh Giá</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!------------------------END PRODUCT(Chi Tiet)-->
+<!--------------------FOOTER-->
+<footer>
+    <div class="container">
+        <div class="row-grid">
+            <div class="footer-item">
+                <p>VỀ CHÚNG TÔI</p>
+                <p>Team 03</p>
+                <p>Đăng kí thành viên</p>
+                <p>Ưu đãi & Đặc quyền</p>
+            </div>
+            <div class="footer-item">
+                <p>CHÍNH SÁCH</p>
+                <p>Chính sách đổi trả 60 ngày</p>
+                <p>Chính sách khuyến mãi</p>
+                <p>Chính sách bảo mật</p>
+                <p>Chính sách giao hàng</p>
+            </div>
+            <div class="footer-item">
+                <p>CHĂM SÓC KHÁCH HÀNG</p>
+                <p>Trải nghiệm mua sắm 100% hài lòng</p>
+                <p>Hỏi đáp - FAQs</p>    
+            </div>
+            <div class="footer-item">
+                <p>ĐỊA CHỈ LIÊN HỆ</p>
+                <p>Văn phòng và trung tâm vận hành Đà Nẵng: Tầng 3, Tòa nhà R, Đường Nguyễn Hữu Thọ, Quận Hải Châu, TP Đà Nẵng</p>
+                <div class="footer-icons">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="mailto:example@example.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--------------------END FOOTER-->
+    <script src="./js/script.js"></script>
+</body>
+</html>

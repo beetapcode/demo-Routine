@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> 
+    <link rel="stylesheet" href="./css/admin.css">
+</head>
+<body>
+    <section class="admin">
+        <div class="row-grid">
+            <div class="admin-sidebar">
+                <div class="admin-sidebar-top">
+                    <img src="./images/logo.png" alt="">
+                </div>
+                <div class="admin-sidebar-content">
+                    <div class="img-admin">
+                        <img style="width: 120px;" src="./images/admin.jpeg" alt="">
+                        <p>ADMIN</p>
+                    </div>
+                    <ul>
+                        <li></li>
+                        <li><a href=""><i class='bx bxs-dashboard'></i>Dashboard</a></li>
+                        <li><a href=""><i class='bx bx-list-ul' ></i>Quản lý tài khoản</a></li>
+                        <li><a href=""><i class='bx bx-list-ul' ></i>Quản lý Đơn Hàng</i></a></li>
+                        <li><a href=""><i class='bx bx-list-ul' ></i>Quản lý Sản Phẩm</i></a></li>
+                        <li><a href=""><i class='bx bx-list-ul' ></i>Thống kê</a></li>     
+                        <li><a href="#"><i class='bx bxs-user '></i>Đăng xuất</a></li>     
+                    </ul>
+                </div>
+            </div>
+<!-- content----------------------->
+            <div class="admin-content">
+                <div class="admin-content-top">
+                    <div class="admin-content-top-left">
+                        <ul class="flex-box">
+                            <li><i class='bx bx-search'></i></li>
+                            <li><i class='bx bx-registered'></i></li>
+                        </ul>
+                    </div>
+               
+                    <div class="admin-content-top-right">
+                        <ul class="flex-box">
+                            <li><i class='bx bx-cart'></i number="15"></li>
+                            <li><i class='bx bx-bell'></i number="6"></li>
+                            <li><i class='bx bxs-chat'></i number="6"></li>
+                            <li class="flex-box">
+                                <img style="width: 75px;" src="./images/logo.png" alt="">
+                                <p><i class='bx bxs-down-arrow'></i></p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="admin-content-main">
+                    <div class="admin-content-main-title">
+                        <h1>Dashboard</h1>
+                    </div>
+                    <div class="admin-content-main-sections">
+                        <!-- Quản lý tài khoản -->
+                        <div class="admin-section">
+                            <h2>Quản lý tài khoản</h2>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Tên tài khoản</th>
+                                        <th>Email</th>
+                                        <th>Trạng thái</th>
+                                        <th>Hành động</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="userTable">
+                                    <!-- Dữ liệu tài khoản sẽ được thêm bằng JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Quản lý đơn hàng -->
+                        <div class="admin-section">
+                            <h2>Quản lý đơn hàng</h2>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Khách hàng</th>
+                                        <th>Tổng tiền</th>
+                                        <th>Trạng thái</th>
+                                        <th>Hành động</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="orderTable">
+                                    <!-- Dữ liệu đơn hàng sẽ được thêm bằng JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Quản lý sản phẩm -->
+                        <div class="admin-section">
+                            <h2>Quản lý sản phẩm</h2>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Tên sản phẩm</th>
+                                        <th>Giá</th>
+                                        <th>Số lượng</th>
+                                        <th>Hành động</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="productTable">
+                                    <!-- Dữ liệu sản phẩm sẽ được thêm bằng JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <script src="./js/admin.js"></script>
+</body>
+</html>
